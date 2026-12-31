@@ -1,0 +1,6 @@
+id=f12_remap
+name=F1/F2 Custom Shortcut
+version=v1.0
+versionCode=1
+author=OpenCode
+description=Remap hardcoded F1 (keyCode 131) and F2 (keyCode 132) to apps set in Settings.Global f1_pkg and f2_pkg. Defaults: F1=org.fossify.contacts, F2=org.fossify.messages. Set value 'none' to disable a key. F3 (keyCode 133) is untouched.

@@ -1,0 +1,7 @@
+package:com.alt.mediinfo
+package:com.android.chrome
+package:com.android.nfc
+package:com.google.android.ims
+package:com.google.android.tts
+package:com.hnlens.lgulink
+package:com.lguplus.appstore

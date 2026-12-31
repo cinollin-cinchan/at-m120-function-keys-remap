@@ -1,0 +1,18 @@
+# Private device-specific partition dumps & local recovery images
+recovery_backups_PRIVATE/
+*.img
+*.bin
+*.zip
+*.jar
+*.odex
+*.vdex
+*.art
+*.apk
+
+# Local logs & temp files
+*.log
+.state
+hwparam.json
+__pycache__/
+*.pyc
+.DS_Store
